@@ -208,7 +208,7 @@ Multi-class model predicting e-commerce delivery outcomes (late, on-time, advanc
 
 <img src="https://streak-stats.demolab.com/?user=krishkumarwork3-beep&theme=radical&hide_border=true&background=0D1117&ring=FF206E&fire=FFD23F&currStreakLabel=00F5FF&cache_bust=1" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishkumarwork3-beep&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F5FF&line=FF206E&point=FFD23F" width="95%"/>
+<img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F5FF&line=FF206E&point=FFD23F" width="95%"/>
 </div>
 
 <br>
