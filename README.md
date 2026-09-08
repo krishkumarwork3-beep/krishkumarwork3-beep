@@ -203,7 +203,7 @@ Multi-class model predicting e-commerce delivery outcomes (late, on-time, advanc
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="165" src="https://github-readme-stats-krish-1a5e.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0D1117&title_color=FF206E&icon_color=00F5FF&text_color=ffffff" />
+<img height="165" src="https://github-readme-stats-nnbt.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0D1117&title_color=FF206E&icon_color=00F5FF&text_color=ffffff" />
 <img height="165" src="https://github-readme-stats-swvg.vercel.app/api/top-langs/?username=krishkumarwork3-beep&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF206E&text_color=ffffff" />
 
 <img src="https://streak-stats.demolab.com/?user=krishkumarwork3-beep&theme=radical&hide_border=true&background=0D1117&ring=FF206E&fire=FFD23F&currStreakLabel=00F5FF&cache_bust=1" />
