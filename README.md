@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/intro-village.webp" width="100%" alt="Hey, I'm Krish Kumar — backend & ML engineer, shipping on Kubernetes daily, rustc contributor, open to internships"/>
+<img src="assets/intro-village.webp" width="100%" alt="Hey, I'm Krish Kumar, backend & ML engineer, shipping on Kubernetes daily, rustc contributor, open to internships"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C8452E&center=true&vCenter=true&width=640&lines=Backend+SDE+%C2%B7+FastAPI+%2F+Flask;Kubernetes+%C2%B7+Docker+%C2%B7+Helm;CI%2FCD+%2B+GitOps+with+ArgoCD;ML+%C2%B7+LSTMs%2C+XGBoost%2C+SHAP;Distributed+Microservices+%26+Redis" alt="Backend SDE · Kubernetes · GitOps · ML"/>
 
@@ -18,7 +18,7 @@
 </div>
 
 <details>
-<summary><b>about.yaml</b> — the same path, as config</summary>
+<summary><b>about.yaml</b>: the same path, as config</summary>
 
 ```yaml
 name: Krish Kumar
@@ -54,77 +54,21 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="assets/projects-missions.webp" width="100%" alt="Six missions: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
 
-<sub>📜 click a scroll to unroll the mission brief</sub>
+<sub>📜 click a scroll to open the mission's repo</sub>
 
 </div>
 
-<!-- TODO: replace dummy Live demo links -->
-<details>
-<summary><img src="assets/scroll-capstoneconnect.svg" width="100%" alt="CapstoneConnect — featured mission (click to unroll)"/></summary>
-<br/>
+<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="assets/scroll-capstoneconnect.svg" width="100%" alt="CapstoneConnect: featured mission, real-time platform"/></a>
 
-> **CapstoneConnect** — a real-time platform that helps students find capstone teammates. A 6-service FastAPI backend on Kubernetes with bi-directional chat over WebSockets + Redis Pub/Sub, engineered to stay stable past 500 concurrent connections.
+<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="assets/scroll-nimbus.svg" width="100%" alt="Nimbus: Kubernetes self-service PaaS"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://capstone-connect.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect#architecture"><img src="https://img.shields.io/badge/Architecture-E3A33B?style=flat-square&logo=kubernetes&logoColor=221E19" alt="Architecture"/></a>
+<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="assets/scroll-secure-share.svg" width="100%" alt="Secure Share: encrypted file sharing"/></a>
 
-</details>
+<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="assets/scroll-hospital.svg" width="100%" alt="Hospital Management System: healthcare portal"/></a>
 
-<details>
-<summary><img src="assets/scroll-nimbus.svg" width="100%" alt="Nimbus — Kubernetes self-service PaaS (click to unroll)"/></summary>
-<br/>
+<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="assets/scroll-turbofan-rul.svg" width="100%" alt="Turbofan RUL Prediction: predictive maintenance"/></a>
 
-> **Nimbus** — ship apps to Kubernetes without raw YAML: a Python Kopf operator reconciles 3 CRDs, and Kaniko does rootless in-cluster builds.
-
-<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://nimbus.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-
-</details>
-
-<details>
-<summary><img src="assets/scroll-secure-share.svg" width="100%" alt="Secure Share — encrypted file sharing (click to unroll)"/></summary>
-<br/>
-
-> **Secure Share** — async, low-latency binary file sharing: Rust backend, TypeScript client, chunked transfer encoding and strict payload checks.
-
-<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://secure-share.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-
-</details>
-
-<details>
-<summary><img src="assets/scroll-hospital.svg" width="100%" alt="Hospital Management System (click to unroll)"/></summary>
-<br/>
-
-> **Hospital Management System** — an 8-table BCNF MySQL schema; 7 stored procedures, 3 functions and 6 triggers keep appointment booking atomic. Flask + SQLAlchemy.
-
-<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://hms.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-
-</details>
-
-<details>
-<summary><img src="assets/scroll-turbofan-rul.svg" width="100%" alt="Turbofan RUL Prediction (click to unroll)"/></summary>
-<br/>
-
-> **Turbofan RUL Prediction** — remaining-useful-life forecasts on NASA C-MAPSS with a BiLSTM + self-attention and Monte Carlo Dropout uncertainty, shipped on Gradio.
-
-<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://huggingface.co/spaces/example/turbofan-rul"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=huggingface&logoColor=white" alt="Live demo"/></a>
-
-</details>
-
-<details>
-<summary><img src="assets/scroll-supply-chain.svg" width="100%" alt="Supply Chain Risk Intelligence (click to unroll)"/></summary>
-<br/>
-
-> **Supply Chain Risk Intelligence** — predicts late / on-time / early / canceled deliveries on SMOTE-balanced data. XGBoost vs Random Forest, KNN and Logistic Regression, explained with SHAP.
-
-<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://huggingface.co/spaces/example/supply-chain-risk"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=huggingface&logoColor=white" alt="Live demo"/></a>
-
-</details>
+<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="assets/scroll-supply-chain.svg" width="100%" alt="Supply Chain Risk Intelligence: ML classification"/></a>
 
 <div align="center">
 
@@ -136,7 +80,7 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="assets/h-stats.svg" width="100%" alt="05 · GitHub stats"/>
 
-<img src="assets/github-stats.webp" width="100%" alt="GitHub stats — commits, languages, streaks. Shipping, every day."/>
+<img src="assets/github-stats.webp" width="100%" alt="GitHub stats: commits, languages, streaks. Shipping, every day."/>
 
 <img height="165" src="https://github-readme-stats-w56l.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&hide_border=true&count_private=true&bg_color=15241A&title_color=E3A33B&icon_color=8FBF6A&text_color=E9D9B4" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats-w56l.vercel.app/api/top-langs/?username=krishkumarwork3-beep&layout=compact&card_width=360&hide_border=true&bg_color=15241A&title_color=E3A33B&text_color=E9D9B4" alt="Top languages"/>
@@ -145,6 +89,6 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=15241A&color=A9C49A&line=E3A33B&point=C8452E&area=true&area_color=567D3E&title_color=E9D9B4" width="100%" alt="Contribution activity graph"/>
 
-<img src="assets/ending-loop.webp" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
+<img src="assets/ending-stage.svg" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
 
 </div>

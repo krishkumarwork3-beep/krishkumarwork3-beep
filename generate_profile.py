@@ -660,7 +660,7 @@ def scroll_frame(W, H, seed, inner, navy=False):
     roll = (f'<g><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
             f'<text x="{cx}" y="{H / 2 + ks * .36:.1f}" text-anchor="middle" font-family="{JP}" font-size="{ks:.0f}" font-weight="900" fill="#141414">{kanji}</text>'
             f'{cap(t)}{cap(b)}</g>')
-    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 1.3s cubic-bezier(.25,.8,.3,1) both}}@keyframes pp{{from{{transform:scaleX(0)}}}}")
+    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 1.3s cubic-bezier(.25,.8,.3,1) both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
     body = f'''<defs>
 <linearGradient id="rw" x1="0" x2="1"><stop offset="0" stop-color="#9C937A"/><stop offset=".3" stop-color="#F2ECD8"/><stop offset=".48" stop-color="#FFFCF2"/><stop offset=".8" stop-color="#D9D0B4"/><stop offset="1" stop-color="#8E856C"/></linearGradient>
 <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#141B3F"/><stop offset=".35" stop-color="#3A4A9E"/><stop offset=".5" stop-color="#5566BC"/><stop offset=".8" stop-color="#2A377C"/><stop offset="1" stop-color="#121838"/></linearGradient>
@@ -677,8 +677,25 @@ def scroll_frame(W, H, seed, inner, navy=False):
     return body, css
 
 
-def project_scroll(name, tag, metric, link, tech, seal, idx, featured=False):
-    W, H = 1000, (232 if featured else 204)
+def _wrap_px(text, size, width):
+    """Wrap by measured width (Segoe UI metrics, what most viewers render)."""
+    from PIL import ImageFont
+    f = ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", size)
+    lines, cur = [], ""
+    for w in text.split():
+        c = (cur + " " + w).strip()
+        if f.getlength(c) <= width:
+            cur = c
+        else:
+            lines.append(cur); cur = w
+    return lines + [cur]
+
+
+def project_scroll(name, tag, metric, link, tech, seal, idx, desc, featured=False):
+    lines = _wrap_px(desc, 15, 520)
+    y_desc = 148 if featured else 140
+    H = y_desc + 21 * (len(lines) - 1) + 88
+    W = 1000
     rnd = random.Random(idx * 7 + 3)
     chips = []
     x = 210
@@ -689,17 +706,19 @@ def project_scroll(name, tag, metric, link, tech, seal, idx, featured=False):
         x += w + 8
     label = "★ FEATURED MISSION · S-RANK · IN ACTIVE DEVELOPMENT" if featured else f"MISSION {idx:02d} · {tag}"
     my = H / 2 - 16
+    body_txt = "".join(f'<text x="210" y="{y_desc + i * 21}" font-family="{SANS}" font-size="15" fill="#2E2418">{esc(ln)}</text>' for i, ln in enumerate(lines))
     inner = f'''{hanko(138, H / 2 - 4, 38 if featured else 34, seal, -7, 26)}
 <text x="210" y="50" font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="2" fill="{VERM}">{esc(label)}</text>
 <text x="208" y="{94 if featured else 90}" font-family="{SERIF}" font-size="{40 if featured else 34}" font-weight="700" fill="{INK}">{esc(name)}</text>
 <text x="210" y="{120 if featured else 114}" font-family="{MONO}" font-size="13" fill="#5A4426" text-decoration="underline">⛩ {esc(link)}</text>
+{body_txt}
 {''.join(chips)}
 <g transform="rotate(-10 822 {my:.0f})" opacity=".85"><circle cx="822" cy="{my:.0f}" r="40" fill="none" stroke="{VERM}" stroke-width="3"/>
 <circle cx="822" cy="{my:.0f}" r="33" fill="none" stroke="{VERM}" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="822" y="{my + 5:.0f}" text-anchor="middle" font-family="{MONO}" font-size="{13 if len(metric) < 8 else 11}" font-weight="700" fill="{VERM}">{esc(metric)}</text></g>
-<text class="blink" x="906" y="{H - 34}" text-anchor="end" font-family="{HAND}" font-size="14" fill="#6B4E2A" textLength="150" lengthAdjust="spacingAndGlyphs">click to unroll ▾</text>'''
+<text x="906" y="{H - 34}" text-anchor="end" font-family="{HAND}" font-size="14" fill="#6B4E2A">open the repo ▸</text>'''
     body, css = scroll_frame(W, H, idx * 13 + 5, inner, navy=idx % 2 == 1)
-    return svg(W, H, body, css, f"{name} — {tag} — {link}")
+    return svg(W, H, body, css, f"{name}: {tag.title()}. {desc}")
 
 
 def more_scroll():
@@ -1032,12 +1051,12 @@ def about_scroll():
 
 
 PROJECTS = [
-    ("capstoneconnect", "CapstoneConnect", "REAL-TIME PLATFORM", "500+ WS", "github.com/krishkumarwork3-beep/capstone-connect", ["FastAPI", "Kubernetes", "Redis", "PostgreSQL", "WebSockets"], "CC"),
-    ("nimbus", "Nimbus", "K8S SELF-SERVICE PAAS", "3 CRDs", "github.com/krishkumarwork3-beep/nimbus", ["Python", "Kubernetes", "Kopf", "Kaniko"], "NB"),
-    ("secure-share", "Secure Share", "ENCRYPTED FILE SHARING", "RUST CORE", "github.com/krishkumarwork3-beep/secure-share", ["Rust", "TypeScript", "Async I/O", "Security"], "SS"),
-    ("hospital", "Hospital Management", "HEALTHCARE PORTAL", "BCNF", "github.com/krishkumarwork3-beep/hospital-management-system", ["Flask", "MySQL", "SQLAlchemy"], "HM"),
-    ("turbofan-rul", "Turbofan RUL Prediction", "PREDICTIVE MAINTENANCE", "BiLSTM", "github.com/krishkumarwork3-beep/turbofan-rul-prediction", ["TensorFlow", "LSTM", "Gradio"], "RL"),
-    ("supply-chain", "Supply Chain Risk Intel", "ML CLASSIFICATION", "4 MODELS", "github.com/krishkumarwork3-beep/supply-chain-risk-intelligence", ["XGBoost", "scikit-learn", "SHAP", "Gradio"], "SC"),
+    ("capstoneconnect", "CapstoneConnect", "REAL-TIME PLATFORM", "500+ WS", "github.com/krishkumarwork3-beep/capstone-connect", ["FastAPI", "Kubernetes", "Redis", "PostgreSQL", "WebSockets"], "CC", "A real-time platform that helps students find capstone teammates. A 6-service FastAPI backend on Kubernetes with bi-directional chat over WebSockets and Redis Pub/Sub, engineered to stay stable past 500 concurrent connections."),
+    ("nimbus", "Nimbus", "K8S SELF-SERVICE PAAS", "3 CRDs", "github.com/krishkumarwork3-beep/nimbus", ["Python", "Kubernetes", "Kopf", "Kaniko"], "NB", "Ship apps to Kubernetes without writing raw YAML. A Python Kopf operator reconciles 3 CRDs, and Kaniko runs rootless in-cluster image builds."),
+    ("secure-share", "Secure Share", "ENCRYPTED FILE SHARING", "RUST CORE", "github.com/krishkumarwork3-beep/secure-share", ["Rust", "TypeScript", "Async I/O", "Security"], "SS", "Async, low-latency binary file sharing with a Rust backend and a TypeScript client, using chunked transfer encoding and strict payload checks."),
+    ("hospital", "Hospital Management", "HEALTHCARE PORTAL", "BCNF", "github.com/krishkumarwork3-beep/hospital-management-system", ["Flask", "MySQL", "SQLAlchemy"], "HM", "An 8-table BCNF MySQL schema where 7 stored procedures, 3 functions and 6 triggers keep appointment booking atomic. Built with Flask and SQLAlchemy."),
+    ("turbofan-rul", "Turbofan RUL Prediction", "PREDICTIVE MAINTENANCE", "BiLSTM", "github.com/krishkumarwork3-beep/turbofan-rul-prediction", ["TensorFlow", "LSTM", "Gradio"], "RL", "Remaining-useful-life forecasts on NASA C-MAPSS using a BiLSTM with self-attention and Monte Carlo Dropout uncertainty, served on Gradio."),
+    ("supply-chain", "Supply Chain Risk Intel", "ML CLASSIFICATION", "4 MODELS", "github.com/krishkumarwork3-beep/supply-chain-risk-intelligence", ["XGBoost", "scikit-learn", "SHAP", "Gradio"], "SC", "Predicts late, on-time, early and canceled deliveries on SMOTE-balanced data. XGBoost compared with Random Forest, KNN and Logistic Regression, explained with SHAP."),
 ]
 
 
@@ -1056,8 +1075,8 @@ if __name__ == "__main__":
     save("stack.svg", stack_scene())
     save("stack-scroll.svg", jutsu_scroll())
     save("village-tour.svg", village_tour())
-    for i, (slug, name, tag, metric, link, tech, seal) in enumerate(PROJECTS):
-        save(f"scroll-{slug}.svg", project_scroll(name, tag, metric, link, tech, seal, i, featured=(i == 0)))
+    for i, (slug, name, tag, metric, link, tech, seal, desc) in enumerate(PROJECTS):
+        save(f"scroll-{slug}.svg", project_scroll(name, tag, metric, link, tech, seal, i, desc, featured=(i == 0)))
     save("scroll-more.svg", more_scroll())
     save("why.svg", why_street())
     save("forest.svg", forest_gate())
