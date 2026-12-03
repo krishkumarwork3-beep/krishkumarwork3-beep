@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+<style>
+.b{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes eq{0%{transform:scaleY(.35)}100%{transform:scaleY(1)}}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){.b,.pulse,.flow{animation:none}}
+</style>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE57A"/><stop offset="1" stop-color="#E0A400"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD23F"/><stop offset="1" stop-color="#FF206E"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="198" rx="16" fill="#161B22" stroke="#30363D"/>
+<rect x="1" y="14" width="6" height="172" rx="3" fill="url(#side)"/>
+<polygon points="92.0,54.0 131.8,77.0 131.8,123.0 92.0,146.0 52.2,123.0 52.2,77.0" fill="url(#gold)"/>
+<circle cx="92" cy="100" r="27" fill="none" stroke="#0D1117" stroke-width="4"/><line x1="92" y1="100" x2="92.0" y2="74.0" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="112.3" y2="83.8" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="117.3" y2="105.8" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="103.3" y2="123.4" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="80.7" y2="123.4" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="66.7" y2="105.8" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><line x1="92" y1="100" x2="71.7" y2="83.8" stroke="#0D1117" stroke-width="4" stroke-linecap="round"/><circle cx="92" cy="100" r="7" fill="#0D1117"/>
+<circle class="pulse" cx="150" cy="44" r="3" fill="#FFD23F"/><circle class="pulse" cx="40" cy="160" r="2.5" fill="#FFD23F" style="animation-delay:-.9s"/>
+<text x="162" y="126" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" fill="url(#gold)">500+</text>
+<text x="352" y="90" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">CONCURRENT</text>
+<text x="352" y="112" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">WEBSOCKETS</text>
+<text x="352" y="134" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#8B949E">stable under load</text>
+<line x1="485" y1="28" x2="485" y2="172" stroke="#30363D"/>
+<rect x="505" y="26" width="370" height="42" rx="10" fill="#0D1117" stroke="#30363D"/><circle cx="527" cy="47" r="5" fill="#3FB950"/><text x="544" y="52" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E6EDF3"><tspan font-weight="700" fill="#FFFFFF">6-service</tspan> microservices backend on Kubernetes</text><rect x="505" y="78" width="370" height="42" rx="10" fill="#0D1117" stroke="#30363D"/><circle cx="527" cy="99" r="5" fill="#58A6FF"/><text x="544" y="104" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E6EDF3"><tspan font-weight="700" fill="#FFFFFF">rustc contributor</tspan> · rust-lang/rust</text><rect x="505" y="130" width="370" height="42" rx="10" fill="#0D1117" stroke="#30363D"/><circle cx="527" cy="151" r="5" fill="#FFD23F"/><text x="544" y="156" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E6EDF3"><tspan font-weight="700" fill="#FFFFFF">Kopf operator</tspan> · 3 CRDs · rootless Kaniko builds</text>
+</svg>

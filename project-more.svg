@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#FF206E"/><stop offset=".5" stop-color="#8338EC"/><stop offset="1" stop-color="#00F5FF"/></linearGradient></defs>
+<rect x="1" y="1" width="438" height="248" rx="15" fill="#0D1117" stroke="#30363D" stroke-dasharray="7 6" stroke-width="1.5"/>
+<text x="220.0" y="112" text-anchor="middle" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="300" fill="url(#a)">+</text>
+<text x="220.0" y="146" text-anchor="middle" font-family="'Segoe UI', Inter, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">More on GitHub</text>
+<text x="220.0" y="172" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#8B949E">experiments · coursework · OSS →</text>
+</svg>
