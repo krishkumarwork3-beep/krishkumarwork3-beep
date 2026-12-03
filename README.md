@@ -43,7 +43,7 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="assets/h-stack.svg" width="100%" alt="02 Â· Tech stack"/>
 
-<img src="assets/tech-stack-ninja.png" width="360" alt="A ninja dives in and lands, fire erupts and 27 tech tiles rise from the ground: STACK UNLOCKED"/>
+<img src="assets/tech-stack-ninja-wide.png" width="100%" alt="A ninja dives into the arena, golden energy erupts on landing and 27 tech tiles rise from the ground and float: STACK UNLOCKED"/>
 
 <img src="assets/stack-scroll.svg" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
 
