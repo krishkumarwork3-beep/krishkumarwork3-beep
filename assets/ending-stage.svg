@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by. Krish Kumar, open to internships.">
 <title>Thanks for stopping by</title>
 <style>
-.pd{animation:pd .55s cubic-bezier(.2,.8,.3,1) .05s both}@keyframes pd{from{transform:translateY(-438px)}to{transform:none}}
-.sg{animation:sg .6s cubic-bezier(.34,1.45,.6,1) .3s both}@keyframes sg{from{transform:translateY(-530px)}to{transform:none}}
+.pd{animation:pd 2s cubic-bezier(.25,.7,.3,1) .4s both}@keyframes pd{from{transform:translateY(-438px)}to{transform:none}}
+.sg{animation:sg 1.8s cubic-bezier(.3,1.2,.5,1) 1.6s both}@keyframes sg{from{transform:translateY(-530px)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){.pd,.sg{animation:none}}
 </style>
 <defs>

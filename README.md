@@ -54,7 +54,6 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="assets/projects-missions.webp" width="100%" alt="Six missions: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
 
-<sub>ðŸ“œ click a scroll to open the mission's repo</sub>
 
 </div>
 

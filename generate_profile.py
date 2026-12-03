@@ -660,7 +660,7 @@ def scroll_frame(W, H, seed, inner, navy=False):
     roll = (f'<g><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
             f'<text x="{cx}" y="{H / 2 + ks * .36:.1f}" text-anchor="middle" font-family="{JP}" font-size="{ks:.0f}" font-weight="900" fill="#141414">{kanji}</text>'
             f'{cap(t)}{cap(b)}</g>')
-    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 1.3s cubic-bezier(.25,.8,.3,1) both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
+    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 2.6s cubic-bezier(.3,.6,.3,1) .2s both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
     body = f'''<defs>
 <linearGradient id="rw" x1="0" x2="1"><stop offset="0" stop-color="#9C937A"/><stop offset=".3" stop-color="#F2ECD8"/><stop offset=".48" stop-color="#FFFCF2"/><stop offset=".8" stop-color="#D9D0B4"/><stop offset="1" stop-color="#8E856C"/></linearGradient>
 <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#141B3F"/><stop offset=".35" stop-color="#3A4A9E"/><stop offset=".5" stop-color="#5566BC"/><stop offset=".8" stop-color="#2A377C"/><stop offset="1" stop-color="#121838"/></linearGradient>
@@ -715,8 +715,7 @@ def project_scroll(name, tag, metric, link, tech, seal, idx, desc, featured=Fals
 {''.join(chips)}
 <g transform="rotate(-10 822 {my:.0f})" opacity=".85"><circle cx="822" cy="{my:.0f}" r="40" fill="none" stroke="{VERM}" stroke-width="3"/>
 <circle cx="822" cy="{my:.0f}" r="33" fill="none" stroke="{VERM}" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="822" y="{my + 5:.0f}" text-anchor="middle" font-family="{MONO}" font-size="{13 if len(metric) < 8 else 11}" font-weight="700" fill="{VERM}">{esc(metric)}</text></g>
-<text x="906" y="{H - 34}" text-anchor="end" font-family="{HAND}" font-size="14" fill="#6B4E2A">open the repo ▸</text>'''
+<text x="822" y="{my + 5:.0f}" text-anchor="middle" font-family="{MONO}" font-size="{13 if len(metric) < 8 else 11}" font-weight="700" fill="{VERM}">{esc(metric)}</text></g>'''
     body, css = scroll_frame(W, H, idx * 13 + 5, inner, navy=idx % 2 == 1)
     return svg(W, H, body, css, f"{name}: {tag.title()}. {desc}")
 
