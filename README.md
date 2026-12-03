@@ -145,6 +145,6 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=15241A&color=A9C49A&line=E3A33B&point=C8452E&area=true&area_color=567D3E&title_color=E9D9B4" width="100%" alt="Contribution activity graph"/>
 
-<img src="assets/ending-scroll.webp" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
+<img src="assets/ending-loop.webp" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
 
 </div>

@@ -605,39 +605,75 @@ def torn_edge(x0, x1, y, amp, seed, down=True):
     return p
 
 
-def scroll_frame(W, H, seed, inner):
-    x0, x1, y0, y1 = 70, W - 70, 16, H - 16
-    rnd = random.Random(seed)
-    top = torn_edge(x0, x1, y0, 7, seed, down=True)
-    bot = torn_edge(x0, x1, y1, 7, seed + 1, down=False)
-    bx = rnd.uniform(x0 + 200, x0 + 300)
-    bite = [(bx, y1 - 2), (bx + 12, y1 - 18), (bx + 30, y1 - 10), (bx + 44, y1 - 22), (bx + 60, y1 - 3)]
-    bot = [p for p in bot if not (bx <= p[0] <= bx + 60)]
-    left = [p for p in bot if p[0] < bx]
-    right = [p for p in bot if p[0] > bx + 60]
-    outline = top + list(reversed(right)) + list(reversed(bite)) + list(reversed(left))
-    paper = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in outline) + " Z"
-    stains = "".join(f'<circle cx="{rnd.uniform(x0 + 40, x1 - 40):.0f}" cy="{rnd.uniform(y0 + 20, y1 - 20):.0f}" r="{rnd.uniform(18, 55):.0f}" fill="url(#stain)"/>' for _ in range(7))
-    fibers = "".join(f'<path d="M{rnd.uniform(x0, x1):.0f} {rnd.uniform(y0, y1):.0f} q{rnd.uniform(-20, 20):.0f} {rnd.uniform(-3, 3):.0f} {rnd.uniform(-40, 40):.0f} {rnd.uniform(-4, 4):.0f}" stroke="#8A6E40" stroke-opacity=".18" fill="none"/>' for _ in range(40))
-    creases = "".join(f'<path d="M{x:.0f} {y0} V{y1}" stroke="#8A6E40" stroke-opacity=".12" stroke-width="2"/>' for x in (x0 + (x1 - x0) * f for f in (.25, .5, .75)))
+JP = "'Yu Gothic', 'Hiragino Sans', 'Noto Sans JP', 'MS Gothic', sans-serif"
+SNAVY = "#2D3A86"
 
-    def roller(cx):
-        return (f'<rect x="{cx - 16}" y="4" width="32" height="{H - 8}" rx="8" fill="url(#rol)"/>'
-                f'<rect x="{cx - 11}" y="-2" width="22" height="16" rx="5" fill="#3A2414"/><rect x="{cx - 11}" y="{H - 14}" width="22" height="16" rx="5" fill="#3A2414"/>'
-                f'<rect x="{cx - 16}" y="{H * .25:.0f}" width="32" height="4" fill="{GOLD}" opacity=".7"/><rect x="{cx - 16}" y="{H * .75:.0f}" width="32" height="4" fill="{GOLD}" opacity=".7"/>')
-    css = (f".pp{{transform-origin:{W / 2}px 0;animation:pp 1.6s cubic-bezier(.25,.8,.3,1) both}}@keyframes pp{{from{{transform:scaleX(.04)}}}}"
-           f".rl{{animation:rl 1.6s cubic-bezier(.25,.8,.3,1) both}}@keyframes rl{{from{{transform:translateX({W / 2 - 56}px)}}}}"
-           f".rr{{animation:rr 1.6s cubic-bezier(.25,.8,.3,1) both}}@keyframes rr{{from{{transform:translateX(-{W / 2 - 56}px)}}}}")
+
+def scroll_frame(W, H, seed, inner, navy=False):
+    """Opened ninja scroll: old, torn, stained paper wound onto ONE roll on the left (the other end
+    hangs free with a ragged edge). The roll alternates: cream with navy bands + 天, or navy with a
+    cream label + 地. Roll ends show the wound paper (olive) around a dark core. Unrolls on load."""
+    rnd = random.Random(seed)
+    cx, R = 56, 23                       # the roll
+    x0, x1, y0, y1 = cx, W - 46, 15, H - 15
+    top = torn_edge(x0 + 20, x1 - 10, y0, 6, seed, down=True)
+    bot = torn_edge(x0 + 20, x1 - 10, y1, 6, seed + 1, down=False)
+    right = []                            # ragged free end
+    y = y0
+    while y < y1:
+        right.append((x1 + rnd.uniform(-14, 6), y)); y += rnd.uniform(6, 16)
+    right.append((x1 - 6, y1))
+    tx = rnd.uniform(x0 + 260, x1 - 300)  # a bite torn out of the bottom edge
+    bot = [p for p in bot if not (tx <= p[0] <= tx + 70)]
+    bite = [(tx, y1), (tx + 9, y1 - 7), (tx + 20, y1 - 12), (tx + 29, y1 - 6), (tx + 42, y1 - 14), (tx + 57, y1 - 5), (tx + 70, y1)]
+    bl = [p for p in bot if p[0] < tx]; br = [p for p in bot if p[0] > tx + 70]
+    outline = [(x0, y0)] + top + right + list(reversed(br)) + list(reversed(bite)) + list(reversed(bl)) + [(x0, y1)]
+    paper = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in outline) + " Z"
+    stains = "".join(f'<ellipse cx="{rnd.uniform(x0 + 60, x1 - 40):.0f}" cy="{rnd.uniform(y0 + 10, y1 - 10):.0f}" rx="{rnd.uniform(20, 70):.0f}" ry="{rnd.uniform(14, 45):.0f}" fill="url(#stain)"/>' for _ in range(8))
+    rings = "".join(f'<circle cx="{rnd.uniform(x0 + 120, x1 - 80):.0f}" cy="{rnd.uniform(y0 + 25, y1 - 25):.0f}" r="{rnd.uniform(14, 26):.0f}" fill="none" stroke="#7A5A2A" stroke-opacity=".16" stroke-width="{rnd.uniform(1.5, 3):.1f}" stroke-dasharray="{rnd.randint(20, 60)} {rnd.randint(4, 12)}"/>' for _ in range(2))
+    fox = "".join(f'<circle cx="{rnd.uniform(x0 + 30, x1 - 10):.0f}" cy="{rnd.uniform(y0 + 6, y1 - 6):.0f}" r="{rnd.uniform(.8, 2.6):.1f}" fill="#7A5226" opacity="{rnd.uniform(.12, .35):.2f}"/>' for _ in range(36))
+    fibers = "".join(f'<path d="M{rnd.uniform(x0, x1):.0f} {rnd.uniform(y0, y1):.0f} q{rnd.uniform(-20, 20):.0f} {rnd.uniform(-3, 3):.0f} {rnd.uniform(-40, 40):.0f} {rnd.uniform(-4, 4):.0f}" stroke="#8A6E40" stroke-opacity=".18" fill="none"/>' for _ in range(40))
+    creases = "".join(f'<path d="M{x:.0f} {y0} q{rnd.uniform(-6, 6):.0f} {(y1 - y0) / 2:.0f} {rnd.uniform(-4, 4):.0f} {y1 - y0}" stroke="#7A5A2A" stroke-opacity=".16" stroke-width="2" fill="none"/>' for x in (x0 + (x1 - x0) * f for f in (.27, .52, .77)))
+    holes = "".join(f'<ellipse cx="{hx:.0f}" cy="{hy:.0f}" rx="{r_:.1f}" ry="{r_ * .7:.1f}" fill="#0d1117" stroke="#4A2C12" stroke-opacity=".7" stroke-width="2.5"/>'
+                    for hx, hy, r_ in [(rnd.uniform(x1 - 140, x1 - 60), rnd.uniform(y0 + 12, y0 + 30), rnd.uniform(3, 5))])
+    bands = (f'<path d="M{x0} {y0 + 9} H{x1}" stroke="{SNAVY}" stroke-width="4" stroke-opacity=".55"/><path d="M{x0} {y0 + 16} H{x1}" stroke="{SNAVY}" stroke-width="1.2" stroke-opacity=".5"/>'
+             f'<path d="M{x0} {y1 - 9} H{x1}" stroke="{SNAVY}" stroke-width="4" stroke-opacity=".55"/><path d="M{x0} {y1 - 16} H{x1}" stroke="{SNAVY}" stroke-width="1.2" stroke-opacity=".5"/>')
+    lab = min(78, H * .5)
+    ks = min(42, lab * .6)
+    t, b = 8, H - 8
+
+    def cap(cy):
+        swirl = "".join(f'<path d="M{cx - r * 1.0:.1f} {cy + .5:.1f} a{r} {r * .3:.1f} 0 0 1 {r * 1.7:.1f} -{r * .12:.1f}" fill="none" stroke="#5E6440" stroke-width=".9" opacity=".8"/>' for r in (17, 12.5))
+        return (f'<ellipse cx="{cx}" cy="{cy}" rx="{R}" ry="7" fill="url(#cap)" stroke="#2A2A1C" stroke-width="1.4"/>{swirl}'
+                f'<ellipse cx="{cx}" cy="{cy + .5}" rx="8.5" ry="3" fill="#2E2A26"/><ellipse cx="{cx - 1.5}" cy="{cy - .4}" rx="5" ry="1.5" fill="#4E4842"/>')
+    if navy:
+        body = (f'<rect x="{cx - R}" y="{t}" width="{2 * R}" height="{b - t}" fill="url(#rb)" stroke="#1E1A17" stroke-width="1.6"/>'
+                f'<rect x="{cx - R}" y="{H / 2 - lab / 2:.1f}" width="{2 * R}" height="{lab:.1f}" fill="url(#rw)" stroke="#1E1A17" stroke-width="1.2"/>'
+                f'<path d="M{cx - R + 6} {t + 10} V{b - 10}" stroke="#9FB0FF" stroke-opacity=".35" stroke-width="3"/>')
+        kanji = "地"
+    else:
+        bh = max(5, H * .05)
+        body = (f'<rect x="{cx - R}" y="{t}" width="{2 * R}" height="{b - t}" fill="url(#rw)" stroke="#1E1A17" stroke-width="1.6"/>'
+                + "".join(f'<rect x="{cx - R + .8}" y="{yb:.1f}" width="{2 * R - 1.6}" height="{bh:.1f}" fill="url(#rb)"/>' for yb in (H / 2 - lab / 2 - bh - 3, H / 2 + lab / 2 + 3))
+                + "".join(f'<circle cx="{cx + rnd.uniform(-14, 14):.0f}" cy="{rnd.uniform(t + 8, b - 8):.0f}" r=".9" fill="#8A7E60" opacity=".6"/>' for _ in range(5)))
+        kanji = "天"
+    roll = (f'<g><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
+            f'<text x="{cx}" y="{H / 2 + ks * .36:.1f}" text-anchor="middle" font-family="{JP}" font-size="{ks:.0f}" font-weight="900" fill="#141414">{kanji}</text>'
+            f'{cap(t)}{cap(b)}</g>')
+    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 1.3s cubic-bezier(.25,.8,.3,1) both}}@keyframes pp{{from{{transform:scaleX(0)}}}}")
     body = f'''<defs>
-<linearGradient id="rol" x1="0" x2="1"><stop offset="0" stop-color="#3B2414"/><stop offset=".45" stop-color="#9A6A3E"/><stop offset=".6" stop-color="#B98A55"/><stop offset="1" stop-color="#3B2414"/></linearGradient>
-<radialGradient id="stain"><stop offset="0" stop-color="#9C7A45" stop-opacity=".24"/><stop offset="1" stop-color="#9C7A45" stop-opacity="0"/></radialGradient>
-<linearGradient id="burn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A3B1C" stop-opacity=".55"/><stop offset=".1" stop-color="#5A3B1C" stop-opacity="0"/><stop offset=".9" stop-color="#5A3B1C" stop-opacity="0"/><stop offset="1" stop-color="#5A3B1C" stop-opacity=".55"/></linearGradient>
-<linearGradient id="paper" x1="0" x2="1"><stop offset="0" stop-color="#C4A56C"/><stop offset=".07" stop-color="{PAPER}"/><stop offset=".93" stop-color="{PAPER}"/><stop offset="1" stop-color="#C4A56C"/></linearGradient>
+<linearGradient id="rw" x1="0" x2="1"><stop offset="0" stop-color="#9C937A"/><stop offset=".3" stop-color="#F2ECD8"/><stop offset=".48" stop-color="#FFFCF2"/><stop offset=".8" stop-color="#D9D0B4"/><stop offset="1" stop-color="#8E856C"/></linearGradient>
+<linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#141B3F"/><stop offset=".35" stop-color="#3A4A9E"/><stop offset=".5" stop-color="#5566BC"/><stop offset=".8" stop-color="#2A377C"/><stop offset="1" stop-color="#121838"/></linearGradient>
+<radialGradient id="cap" cx=".45" cy=".4"><stop offset="0" stop-color="#B9B98E"/><stop offset=".7" stop-color="#A2A276"/><stop offset="1" stop-color="#7E7F55"/></radialGradient>
+<radialGradient id="stain"><stop offset="0" stop-color="#9C7A45" stop-opacity=".28"/><stop offset=".7" stop-color="#9C7A45" stop-opacity=".1"/><stop offset="1" stop-color="#9C7A45" stop-opacity="0"/></radialGradient>
+<linearGradient id="paper" x1="0" x2="1"><stop offset="0" stop-color="#CDB98A"/><stop offset=".06" stop-color="{PAPER}"/><stop offset=".85" stop-color="#E6D3A8"/><stop offset="1" stop-color="#CDB283"/></linearGradient>
+<filter id="burnf" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
 <clipPath id="pc"><path d="{paper}"/></clipPath></defs>
 <g class="pp"><path d="{paper}" fill="#000" opacity=".35" transform="translate(4 6)"/>
-<path d="{paper}" fill="url(#paper)"/><g clip-path="url(#pc)">{stains}{fibers}{creases}<rect width="{W}" height="{H}" fill="url(#burn)"/>{inner}</g>
-<path d="{paper}" fill="none" stroke="#7A5A2A" stroke-opacity=".7"/></g>
-<g class="rl">{roller(x0 - 4)}</g><g class="rr">{roller(x1 + 4)}</g>'''
+<path d="{paper}" fill="url(#paper)"/><g clip-path="url(#pc)">{stains}{rings}{fibers}{creases}{fox}{bands}
+<path d="{paper}" fill="none" stroke="#5A3412" stroke-opacity=".55" stroke-width="16" filter="url(#burnf)"/>{inner}</g>
+<path d="{paper}" fill="none" stroke="#6A4A22" stroke-opacity=".8" stroke-width="1.2"/>{holes}</g>
+{roll}'''
     return body, css
 
 
@@ -662,14 +698,14 @@ def project_scroll(name, tag, metric, link, tech, seal, idx, featured=False):
 <circle cx="822" cy="{my:.0f}" r="33" fill="none" stroke="{VERM}" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="822" y="{my + 5:.0f}" text-anchor="middle" font-family="{MONO}" font-size="{13 if len(metric) < 8 else 11}" font-weight="700" fill="{VERM}">{esc(metric)}</text></g>
 <text class="blink" x="906" y="{H - 34}" text-anchor="end" font-family="{HAND}" font-size="14" fill="#6B4E2A" textLength="150" lengthAdjust="spacingAndGlyphs">click to unroll ▾</text>'''
-    body, css = scroll_frame(W, H, idx * 13 + 5, inner)
+    body, css = scroll_frame(W, H, idx * 13 + 5, inner, navy=idx % 2 == 1)
     return svg(W, H, body, css, f"{name} — {tag} — {link}")
 
 
 def more_scroll():
-    W, H = 1000, 112
-    inner = (f'<text x="500" y="62" text-anchor="middle" font-family="{SERIF}" font-size="26" font-weight="700" fill="{INK}">More missions on GitHub ▸</text>'
-             f'<text x="500" y="86" text-anchor="middle" font-family="{HAND}" font-size="13" fill="#6B4E2A" textLength="260" lengthAdjust="spacingAndGlyphs">experiments · coursework · open source</text>')
+    W, H = 1000, 128
+    inner = (f'<text x="500" y="66" text-anchor="middle" font-family="{SERIF}" font-size="26" font-weight="700" fill="{INK}">More missions on GitHub ▸</text>'
+             f'<text x="500" y="90" text-anchor="middle" font-family="{HAND}" font-size="13" fill="#6B4E2A" textLength="260" lengthAdjust="spacingAndGlyphs">experiments · coursework · open source</text>')
     body, css = scroll_frame(W, H, 99, inner)
     return svg(W, H, body, css, "More projects on GitHub")
 
@@ -686,7 +722,7 @@ def jutsu_scroll():
             r, c = divmod(j, 2)
             cols.append(f'<text x="{x + c * 120}" y="{100 + r * 34}" font-family="{SERIF}" font-size="16" font-weight="700" fill="{INK}"{' textLength="108" lengthAdjust="spacingAndGlyphs"' if len(it) > 11 else ''}>{esc(it)}</text>')
     inner = "".join(cols) + hanko(872, 236, 24, "技", -8, 24)
-    body, css = scroll_frame(W, H, 42, inner)
+    body, css = scroll_frame(W, H, 42, inner, navy=True)
     return svg(W, H, body, css, "Jutsu scroll — " + "; ".join(f"{t}: {', '.join(i)}" for t, _, _, i in LANES))
 
 
