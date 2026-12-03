@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/intro.svg" width="100%" alt="Hey, I'm Krish Kumar — backend & ML engineer, shipping on Kubernetes daily, rustc contributor, open to internships"/>
+<img src="assets/intro-village.webp" width="100%" alt="Hey, I'm Krish Kumar — backend & ML engineer, shipping on Kubernetes daily, rustc contributor, open to internships"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C8452E&center=true&vCenter=true&width=640&lines=Backend+SDE+%C2%B7+FastAPI+%2F+Flask;Kubernetes+%C2%B7+Docker+%C2%B7+Helm;CI%2FCD+%2B+GitOps+with+ArgoCD;ML+%C2%B7+LSTMs%2C+XGBoost%2C+SHAP;Distributed+Microservices+%26+Redis" alt="Backend SDE · Kubernetes · GitOps · ML"/>
 
