@@ -42,6 +42,10 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="assets/h-stack.svg" width="100%" alt="02 Â· Tech stack"/>
 
+<!-- TECH-STACK VIDEO: on github.com, edit this README, drag tech-stack-ninja.mp4 onto the empty line below this comment,
+     wait for the https://github.com/user-attachments/assets/... link to appear, then delete the stack.svg <img> line under it. -->
+
+
 <img src="assets/stack.svg" width="100%" alt="A ninja lands in the arena, fire erupts and 27 tech tiles rise from the ground: languages & data, backend & infra, ML & observability"/>
 
 <img src="assets/stack-scroll.svg" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
