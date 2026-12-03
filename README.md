@@ -45,7 +45,7 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="assets/tech-stack-ninja.webp" width="100%" alt="A ninja dives into the arena, golden energy erupts on landing and 27 tech tiles rise from the ground and float: STACK UNLOCKED"/>
 
-<img src="assets/stack-scroll.webp" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
+<img src="assets/jutsu-scroll.webp" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
 
 <img src="https://skillicons.dev/icons?i=python,rust,cpp,js,ts,postgres,mysql,fastapi,flask,redis&theme=dark&perline=10" alt="Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, FastAPI, Flask, Redis"/><br/>
 <img src="https://skillicons.dev/icons?i=kubernetes,docker,githubactions,aws,tensorflow,sklearn,prometheus,grafana,linux,git&theme=dark&perline=10" alt="Kubernetes, Docker, GitHub Actions, AWS, TensorFlow, scikit-learn, Prometheus, Grafana, Linux, Git"/>
