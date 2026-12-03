@@ -609,7 +609,7 @@ JP = "'Yu Gothic', 'Hiragino Sans', 'Noto Sans JP', 'MS Gothic', sans-serif"
 SNAVY = "#2D3A86"
 
 
-def scroll_frame(W, H, seed, inner, navy=False):
+def scroll_frame(W, H, seed, inner, navy=False, unroll=True):
     """Opened ninja scroll: old, torn, stained paper wound onto ONE roll on the left (the other end
     hangs free with a ragged edge). The roll alternates: cream with navy bands + 天, or navy with a
     cream label + 地. Roll ends show the wound paper (olive) around a dark core. Unrolls on load."""
@@ -660,7 +660,7 @@ def scroll_frame(W, H, seed, inner, navy=False):
     roll = (f'<g class="roll"><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
             f'<text x="{cx}" y="{H / 2 + ks * .36:.1f}" text-anchor="middle" font-family="{JP}" font-size="{ks:.0f}" font-weight="900" fill="#141414">{kanji}</text>'
             f'{cap(t)}{cap(b)}</g>')
-    css = (f".pp{{transform-origin:{x0}px 0;animation:pp 5.5s cubic-bezier(.35,.45,.35,1) .3s both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
+    css = "" if not unroll else (f".pp{{transform-origin:{x0}px 0;animation:pp 5.5s cubic-bezier(.35,.45,.35,1) .3s both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
     body = f'''<defs>
 <linearGradient id="rw" x1="0" x2="1"><stop offset="0" stop-color="#9C937A"/><stop offset=".3" stop-color="#F2ECD8"/><stop offset=".48" stop-color="#FFFCF2"/><stop offset=".8" stop-color="#D9D0B4"/><stop offset="1" stop-color="#8E856C"/></linearGradient>
 <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#141B3F"/><stop offset=".35" stop-color="#3A4A9E"/><stop offset=".5" stop-color="#5566BC"/><stop offset=".8" stop-color="#2A377C"/><stop offset="1" stop-color="#121838"/></linearGradient>
@@ -1028,10 +1028,10 @@ def about_scroll():
         ty = (y - 40, y - 23) if pos == "up" else (y + 34, y + 51)
         labels.append(f'<text x="{x}" y="{ty[0]}" text-anchor="middle" font-family="{SERIF}" font-size="13" font-weight="700" fill="{INK}">{esc(a)}</text>'
                       f'<text x="{x}" y="{ty[1]}" text-anchor="middle" font-family="{SERIF}" font-size="13" font-weight="700" fill="{INK}">{esc(b)}</text>')
-    labels.append(f'<text x="862" y="{uy - 34}" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{VERM}">NOW BUILDING</text>'
-                  f'<text x="862" y="{uy - 16}" text-anchor="end" font-family="{SERIF}" font-size="15" font-weight="700" fill="{INK}">CapstoneConnect</text>'
-                  f'<text x="862" y="{dy + 30}" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{MOSS}">NOW LEARNING</text>'
-                  f'<text x="862" y="{dy + 47}" text-anchor="end" font-family="{SERIF}" font-size="15" font-weight="700" fill="{INK}">Istio · eBPF</text>')
+    labels.append(f'<text x="818" y="{uy - 30}" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{VERM}">NOW BUILDING</text>'
+                  f'<text x="818" y="{uy - 12}" text-anchor="end" font-family="{SERIF}" font-size="15" font-weight="700" fill="{INK}">CapstoneConnect</text>'
+                  f'<text x="818" y="{dy + 22}" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{MOSS}">NOW LEARNING</text>'
+                  f'<text x="818" y="{dy + 39}" text-anchor="end" font-family="{SERIF}" font-size="15" font-weight="700" fill="{INK}">Istio · eBPF</text>')
     marks.append(f'<path d="M850 {uy - 9} l8 9 l-8 9 l-8 -9Z" fill="{VERM}"/><path d="M850 {dy - 9} l8 9 l-8 9 l-8 -9Z" fill="{MOSS}"/>')
 
     def mover(path, delay):
@@ -1043,9 +1043,9 @@ def about_scroll():
 {line(up, VERM)}{line(dn, MOSS)}{line(main, INK, 'stroke-dasharray="14 7"')}
 {''.join(marks)}{''.join(labels)}
 {mover(main + f" L{ux} {uy} H850", 0)}{mover(main + f" L{ux} {dy} H850", -4.5)}
-<text x="150" y="{H - 42}" font-family="{HAND}" font-size="11.5" fill="#5A4026" textLength="660" lengthAdjust="spacingAndGlyphs">fun_fact: "Resolved race conditions across 100+ simulated concurrent requests – and lived to tell the tale"</text>
+<text x="150" y="{H - 42}" font-family="{HAND}" font-size="11.5" fill="#5A4026" textLength="520" lengthAdjust="spacingAndGlyphs">fun_fact: "Resolved race conditions across 100+ simulated concurrent requests – and lived to tell the tale"</text>
 {hanko(888, 52, 17, "道", -8, 17)}'''
-    body, css = scroll_frame(W, H, 5, inner)
+    body, css = scroll_frame(W, H, 5, inner, unroll=False)
     return svg(W, H, body, css, "The shinobi path: Thapar CSE → microservices → Kubernetes operators → WebSockets → BCNF → explainable ML; now building CapstoneConnect, learning Istio and eBPF")
 
 

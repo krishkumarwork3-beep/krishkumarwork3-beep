@@ -13,7 +13,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="01 · About me"/>
 
-<img src="assets/about.webp" width="100%" alt="The shinobi path: Thapar CSE → microservices → Kubernetes operators → WebSockets → BCNF → explainable ML · now building CapstoneConnect · now learning Istio &amp; eBPF"/>
+<img src="assets/about.svg" width="100%" alt="The shinobi path: Thapar CSE → microservices → Kubernetes operators → WebSockets → BCNF → explainable ML · now building CapstoneConnect · now learning Istio &amp; eBPF"/>
 
 </div>
 
