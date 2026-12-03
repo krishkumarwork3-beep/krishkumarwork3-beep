@@ -52,7 +52,7 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="assets/h-projects.svg" width="100%" alt="03 · Projects"/>
 
-<img src="assets/village-tour.svg" width="100%" alt="Village tour, one stop per project: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
+<img src="assets/projects-missions.webp" width="100%" alt="Six missions: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
 
 <sub>📜 click a scroll to unroll the mission brief</sub>
 
@@ -132,9 +132,9 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="assets/h-why.svg" width="100%" alt="04 · Why hire me"/>
 
-<img src="assets/why.svg" width="100%" alt="Defensive & idempotent design · Declarative infra & GitOps · Database efficiency first · Observability built in"/>
+<img src="assets/why-hire-me.webp" width="100%" alt="Defensive & idempotent design · Declarative infra & GitOps · Database efficiency first · Observability built in"/>
 
-<img src="assets/forest.svg" width="100%" alt="05 · GitHub stats — the forest shrine"/>
+<img src="assets/github-stats.webp" width="100%" alt="GitHub stats — commits, languages, streaks. Shipping, every day."/>
 
 <img height="165" src="https://github-readme-stats-w56l.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&hide_border=true&count_private=true&bg_color=15241A&title_color=E3A33B&icon_color=8FBF6A&text_color=E9D9B4" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats-w56l.vercel.app/api/top-langs/?username=krishkumarwork3-beep&layout=compact&card_width=360&hide_border=true&bg_color=15241A&title_color=E3A33B&text_color=E9D9B4" alt="Top languages"/>
@@ -143,6 +143,6 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=15241A&color=A9C49A&line=E3A33B&point=C8452E&area=true&area_color=567D3E&title_color=E9D9B4" width="100%" alt="Contribution activity graph"/>
 
-<img src="assets/footer.svg" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems."/>
+<img src="assets/ending.webp" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
 
 </div>
