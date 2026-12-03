@@ -45,7 +45,7 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="assets/tech-stack-ninja.webp" width="100%" alt="A ninja dives into the arena, golden energy erupts on landing and 27 tech tiles rise from the ground and float: STACK UNLOCKED"/>
 
-<img src="assets/stack-scroll.svg" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
+<img src="assets/stack-scroll.webp" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
 
 <img src="https://skillicons.dev/icons?i=python,rust,cpp,js,ts,postgres,mysql,fastapi,flask,redis&theme=dark&perline=10" alt="Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, FastAPI, Flask, Redis"/><br/>
 <img src="https://skillicons.dev/icons?i=kubernetes,docker,githubactions,aws,tensorflow,sklearn,prometheus,grafana,linux,git&theme=dark&perline=10" alt="Kubernetes, Docker, GitHub Actions, AWS, TensorFlow, scikit-learn, Prometheus, Grafana, Linux, Git"/>
@@ -57,21 +57,21 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 </div>
 
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="assets/scroll-capstoneconnect.svg" width="100%" alt="CapstoneConnect: featured mission, real-time platform"/></a>
+<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="assets/scroll-capstoneconnect.webp" width="100%" alt="CapstoneConnect: featured mission, real-time platform"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="assets/scroll-nimbus.svg" width="100%" alt="Nimbus: Kubernetes self-service PaaS"/></a>
+<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="assets/scroll-nimbus.webp" width="100%" alt="Nimbus: Kubernetes self-service PaaS"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="assets/scroll-secure-share.svg" width="100%" alt="Secure Share: encrypted file sharing"/></a>
+<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="assets/scroll-secure-share.webp" width="100%" alt="Secure Share: encrypted file sharing"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="assets/scroll-hospital.svg" width="100%" alt="Hospital Management System: healthcare portal"/></a>
+<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="assets/scroll-hospital.webp" width="100%" alt="Hospital Management System: healthcare portal"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="assets/scroll-turbofan-rul.svg" width="100%" alt="Turbofan RUL Prediction: predictive maintenance"/></a>
+<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="assets/scroll-turbofan-rul.webp" width="100%" alt="Turbofan RUL Prediction: predictive maintenance"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="assets/scroll-supply-chain.svg" width="100%" alt="Supply Chain Risk Intelligence: ML classification"/></a>
+<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="assets/scroll-supply-chain.webp" width="100%" alt="Supply Chain Risk Intelligence: ML classification"/></a>
 
 <div align="center">
 
-<a href="https://github.com/krishkumarwork3-beep?tab=repositories"><img src="assets/scroll-more.svg" width="100%" alt="More missions on GitHub"/></a>
+<a href="https://github.com/krishkumarwork3-beep?tab=repositories"><img src="assets/scroll-more.webp" width="100%" alt="More missions on GitHub"/></a>
 
 <img src="assets/h-why.svg" width="100%" alt="04 Â· Why hire me"/>
 
@@ -88,6 +88,6 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests â€
 
 <img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=15241A&color=A9C49A&line=E3A33B&point=C8452E&area=true&area_color=567D3E&title_color=E9D9B4" width="100%" alt="Contribution activity graph"/>
 
-<img src="assets/ending-stage.svg" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems. Thanks for stopping by."/>
+<img src="assets/end-scroll.webp" width="29.1%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems."/><img src="assets/end-train.webp" width="41.6%" alt="A train window looking out over green fields"/><img src="assets/end-sign.webp" width="29.1%" alt="Thanks for stopping by. Krish Kumar, Backend, ML, Cloud-Native. Open to internships."/>
 
 </div>

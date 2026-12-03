@@ -657,7 +657,7 @@ def scroll_frame(W, H, seed, inner, navy=False):
                 + "".join(f'<rect x="{cx - R + .8}" y="{yb:.1f}" width="{2 * R - 1.6}" height="{bh:.1f}" fill="url(#rb)"/>' for yb in (H / 2 - lab / 2 - bh - 3, H / 2 + lab / 2 + 3))
                 + "".join(f'<circle cx="{cx + rnd.uniform(-14, 14):.0f}" cy="{rnd.uniform(t + 8, b - 8):.0f}" r=".9" fill="#8A7E60" opacity=".6"/>' for _ in range(5)))
         kanji = "天"
-    roll = (f'<g><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
+    roll = (f'<g class="roll"><rect x="{cx - R + 4}" y="{t + 6}" width="{2 * R}" height="{b - t}" fill="#000" opacity=".3"/>{body}'
             f'<text x="{cx}" y="{H / 2 + ks * .36:.1f}" text-anchor="middle" font-family="{JP}" font-size="{ks:.0f}" font-weight="900" fill="#141414">{kanji}</text>'
             f'{cap(t)}{cap(b)}</g>')
     css = (f".pp{{transform-origin:{x0}px 0;animation:pp 5.5s cubic-bezier(.35,.45,.35,1) .3s both}}@keyframes pp{{from{{transform:scaleX(.02)}}}}")
