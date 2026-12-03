@@ -2,22 +2,22 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Krish Kumar — Machine Learning · Backend Systems · Cloud-Native Infra"/>
+<img src="assets/intro.svg" width="100%" alt="Hey, I'm Krish Kumar — backend & ML engineer, shipping on Kubernetes daily, rustc contributor, open to internships"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E3A33B&center=true&vCenter=true&width=640&lines=Backend+SDE+%C2%B7+FastAPI+%2F+Flask;Kubernetes+%C2%B7+Docker+%C2%B7+Helm;CI%2FCD+%2B+GitOps+with+ArgoCD;ML+%C2%B7+LSTMs%2C+XGBoost%2C+SHAP;Distributed+Microservices+%26+Redis" alt="Backend SDE · Kubernetes · GitOps · ML"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C8452E&center=true&vCenter=true&width=640&lines=Backend+SDE+%C2%B7+FastAPI+%2F+Flask;Kubernetes+%C2%B7+Docker+%C2%B7+Helm;CI%2FCD+%2B+GitOps+with+ArgoCD;ML+%C2%B7+LSTMs%2C+XGBoost%2C+SHAP;Distributed+Microservices+%26+Redis" alt="Backend SDE · Kubernetes · GitOps · ML"/>
 
-<a href="mailto:kkumar2_be24@thapar.edu"><img src="https://img.shields.io/badge/Hire_me-3E8E84?style=for-the-badge&logo=maildotru&logoColor=white" alt="Hire me"/></a><a href="https://linkedin.com/in/krish-kumar-90a78a33b"><img src="https://img.shields.io/badge/LinkedIn-4A6E96?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><a href="https://portfolio-site-jsbo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F2429?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a><a href="https://github.com/rust-lang/rust/pull/157903"><img src="https://img.shields.io/badge/rustc-contributor-C9553D?style=for-the-badge&logo=rust&logoColor=white&labelColor=3A4249" alt="rustc contributor"/></a><a href="https://github.com/krishkumarwork3-beep/krishkumarwork3-beep/blob/main/Krish_Kumar_Resume%20(1)%20(1).pdf"><img src="https://img.shields.io/badge/Resume-E3A33B?style=for-the-badge&logo=readdotcv&logoColor=111417" alt="Resume"/></a><a href="https://github.com/krishkumarwork3-beep"><img src="https://img.shields.io/badge/GitHub-3A4249?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:kkumar2_be24@thapar.edu"><img src="https://img.shields.io/badge/Hire_me-C8452E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Hire me"/></a><a href="https://linkedin.com/in/krish-kumar-90a78a33b"><img src="https://img.shields.io/badge/LinkedIn-26304A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><a href="https://portfolio-site-jsbo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-221E19?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a><a href="https://github.com/rust-lang/rust/pull/157903"><img src="https://img.shields.io/badge/rustc-contributor-C8452E?style=for-the-badge&logo=rust&logoColor=white&labelColor=7A5232" alt="rustc contributor"/></a><a href="https://github.com/krishkumarwork3-beep/krishkumarwork3-beep/blob/main/Krish_Kumar_Resume%20(1)%20(1).pdf"><img src="https://img.shields.io/badge/Resume-E3A33B?style=for-the-badge&logo=readdotcv&logoColor=221E19" alt="Resume"/></a><a href="https://github.com/krishkumarwork3-beep"><img src="https://img.shields.io/badge/GitHub-567D3E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<img src="assets/highlights.svg" width="100%" alt="500+ concurrent WebSockets · 6 microservices on Kubernetes · rustc contributor · Kopf operator with 3 CRDs"/>
+<img src="assets/ema.svg" width="100%" alt="500+ concurrent WebSockets · 6 microservices on Kubernetes · rustc contributor · Kopf operator with 3 CRDs"/>
 
 <img src="assets/h-about.svg" width="100%" alt="01 · About me"/>
 
-<img src="assets/about.svg" width="100%" alt="Route map: Thapar CSE → distributed microservices → Kubernetes operators → WebSockets → BCNF → explainable ML · now building CapstoneConnect · now learning Istio &amp; eBPF"/>
+<img src="assets/about.svg" width="100%" alt="The shinobi path: Thapar CSE → microservices → Kubernetes operators → WebSockets → BCNF → explainable ML · now building CapstoneConnect · now learning Istio &amp; eBPF"/>
 
 </div>
 
 <details>
-<summary><b>about.yaml</b> — the same route, as config</summary>
+<summary><b>about.yaml</b> — the same path, as config</summary>
 
 ```yaml
 name: Krish Kumar
@@ -42,52 +42,105 @@ fun_fact: "Resolved race conditions across 100+ simulated concurrent requests �
 
 <img src="assets/h-stack.svg" width="100%" alt="02 · Tech stack"/>
 
-<img src="assets/stack-orbit.svg" width="100%" alt="Tech stack orbiting a laptop: languages & data, backend & infra, ML & observability"/>
+<img src="assets/stack.svg" width="100%" alt="A ninja lands in the arena, fire erupts and 27 tech tiles rise from the ground: languages & data, backend & infra, ML & observability"/>
 
-<img src="assets/stack-board.svg" width="100%" alt="Departures board: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, Redis, FastAPI, Flask, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
+<img src="assets/stack-scroll.svg" width="100%" alt="Jutsu scroll: Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, SQLAlchemy, FastAPI, Flask, Redis, WebSockets, Kubernetes, Docker, Helm, ArgoCD, GitHub Actions, AWS, TensorFlow, scikit-learn, XGBoost, SHAP, Gradio, Prometheus, Grafana, Linux, Git"/>
 
 <img src="https://skillicons.dev/icons?i=python,rust,cpp,js,ts,postgres,mysql,fastapi,flask,redis&theme=dark&perline=10" alt="Python, Rust, C++, JavaScript, TypeScript, PostgreSQL, MySQL, FastAPI, Flask, Redis"/><br/>
 <img src="https://skillicons.dev/icons?i=kubernetes,docker,githubactions,aws,tensorflow,sklearn,prometheus,grafana,linux,git&theme=dark&perline=10" alt="Kubernetes, Docker, GitHub Actions, AWS, TensorFlow, scikit-learn, Prometheus, Grafana, Linux, Git"/>
 
 <img src="assets/h-projects.svg" width="100%" alt="03 · Projects"/>
 
-<img src="assets/projects-train.svg" width="100%" alt="Project train: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
+<img src="assets/village-tour.svg" width="100%" alt="Village tour, one stop per project: CapstoneConnect, Nimbus, Secure Share, Hospital Management, Turbofan RUL, Supply Chain Risk"/>
+
+<sub>📜 click a scroll to unroll the mission brief</sub>
+
+</div>
 
 <!-- TODO: replace dummy Live demo links -->
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="assets/project-capstoneconnect.svg" width="100%" alt="CapstoneConnect — featured project"/></a>
+<details>
+<summary><img src="assets/scroll-capstoneconnect.svg" width="100%" alt="CapstoneConnect — featured mission (click to unroll)"/></summary>
+<br/>
 
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="https://img.shields.io/badge/Source-1F2429?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
-<a href="https://capstone-connect.example.com"><img src="https://img.shields.io/badge/Live_demo-3E8E84?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
-<a href="https://github.com/krishkumarwork3-beep/capstone-connect#architecture"><img src="https://img.shields.io/badge/Architecture-E3A33B?style=flat-square&logo=kubernetes&logoColor=111417" alt="Architecture"/></a>
+> **CapstoneConnect** — a real-time platform that helps students find capstone teammates. A 6-service FastAPI backend on Kubernetes with bi-directional chat over WebSockets + Redis Pub/Sub, engineered to stay stable past 500 concurrent connections.
 
-<br/><br/>
+<a href="https://github.com/krishkumarwork3-beep/capstone-connect"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://capstone-connect.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/krishkumarwork3-beep/capstone-connect#architecture"><img src="https://img.shields.io/badge/Architecture-E3A33B?style=flat-square&logo=kubernetes&logoColor=221E19" alt="Architecture"/></a>
 
-<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="assets/project-nimbus.svg" width="49%" alt="Nimbus — Kubernetes self-service PaaS"/></a>
-<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="assets/project-secure-share.svg" width="49%" alt="Secure Share — encrypted file sharing"/></a>
-<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="assets/project-hospital.svg" width="49%" alt="Hospital Management System"/></a>
-<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="assets/project-turbofan-rul.svg" width="49%" alt="Turbofan RUL Prediction"/></a>
-<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="assets/project-supply-chain.svg" width="49%" alt="Supply Chain Risk Intelligence"/></a>
-<a href="https://github.com/krishkumarwork3-beep?tab=repositories"><img src="assets/project-more.svg" width="49%" alt="More on GitHub"/></a>
+</details>
 
-<sub><b>Live demos</b> ▸
-<a href="https://nimbus.example.com">Nimbus</a> ·
-<a href="https://secure-share.example.com">Secure Share</a> ·
-<a href="https://hms.example.com">Hospital Management</a> ·
-<a href="https://huggingface.co/spaces/example/turbofan-rul">Turbofan RUL</a> ·
-<a href="https://huggingface.co/spaces/example/supply-chain-risk">Supply Chain Risk</a></sub>
+<details>
+<summary><img src="assets/scroll-nimbus.svg" width="100%" alt="Nimbus — Kubernetes self-service PaaS (click to unroll)"/></summary>
+<br/>
+
+> **Nimbus** — ship apps to Kubernetes without raw YAML: a Python Kopf operator reconciles 3 CRDs, and Kaniko does rootless in-cluster builds.
+
+<a href="https://github.com/krishkumarwork3-beep/nimbus"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://nimbus.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
+
+</details>
+
+<details>
+<summary><img src="assets/scroll-secure-share.svg" width="100%" alt="Secure Share — encrypted file sharing (click to unroll)"/></summary>
+<br/>
+
+> **Secure Share** — async, low-latency binary file sharing: Rust backend, TypeScript client, chunked transfer encoding and strict payload checks.
+
+<a href="https://github.com/krishkumarwork3-beep/secure-share"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://secure-share.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
+
+</details>
+
+<details>
+<summary><img src="assets/scroll-hospital.svg" width="100%" alt="Hospital Management System (click to unroll)"/></summary>
+<br/>
+
+> **Hospital Management System** — an 8-table BCNF MySQL schema; 7 stored procedures, 3 functions and 6 triggers keep appointment booking atomic. Flask + SQLAlchemy.
+
+<a href="https://github.com/krishkumarwork3-beep/hospital-management-system"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://hms.example.com"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo"/></a>
+
+</details>
+
+<details>
+<summary><img src="assets/scroll-turbofan-rul.svg" width="100%" alt="Turbofan RUL Prediction (click to unroll)"/></summary>
+<br/>
+
+> **Turbofan RUL Prediction** — remaining-useful-life forecasts on NASA C-MAPSS with a BiLSTM + self-attention and Monte Carlo Dropout uncertainty, shipped on Gradio.
+
+<a href="https://github.com/krishkumarwork3-beep/turbofan-rul-prediction"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://huggingface.co/spaces/example/turbofan-rul"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=huggingface&logoColor=white" alt="Live demo"/></a>
+
+</details>
+
+<details>
+<summary><img src="assets/scroll-supply-chain.svg" width="100%" alt="Supply Chain Risk Intelligence (click to unroll)"/></summary>
+<br/>
+
+> **Supply Chain Risk Intelligence** — predicts late / on-time / early / canceled deliveries on SMOTE-balanced data. XGBoost vs Random Forest, KNN and Logistic Regression, explained with SHAP.
+
+<a href="https://github.com/krishkumarwork3-beep/supply-chain-risk-intelligence"><img src="https://img.shields.io/badge/Source-221E19?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+<a href="https://huggingface.co/spaces/example/supply-chain-risk"><img src="https://img.shields.io/badge/Live_demo-567D3E?style=flat-square&logo=huggingface&logoColor=white" alt="Live demo"/></a>
+
+</details>
+
+<div align="center">
+
+<a href="https://github.com/krishkumarwork3-beep?tab=repositories"><img src="assets/scroll-more.svg" width="100%" alt="More missions on GitHub"/></a>
 
 <img src="assets/h-why.svg" width="100%" alt="04 · Why hire me"/>
 
 <img src="assets/why.svg" width="100%" alt="Defensive & idempotent design · Declarative infra & GitOps · Database efficiency first · Observability built in"/>
 
-<img src="assets/h-stats.svg" width="100%" alt="05 · GitHub stats"/>
+<img src="assets/forest.svg" width="100%" alt="05 · GitHub stats — the forest shrine"/>
 
-<img height="165" src="https://github-readme-stats-w56l.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&hide_border=true&count_private=true&bg_color=181C20&title_color=E3A33B&icon_color=3E8E84&text_color=ECE4D2" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats-w56l.vercel.app/api/top-langs/?username=krishkumarwork3-beep&layout=compact&card_width=360&hide_border=true&bg_color=181C20&title_color=E3A33B&text_color=ECE4D2" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-w56l.vercel.app/api?username=krishkumarwork3-beep&show_icons=true&hide_border=true&count_private=true&bg_color=15241A&title_color=E3A33B&icon_color=8FBF6A&text_color=E9D9B4" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-w56l.vercel.app/api/top-langs/?username=krishkumarwork3-beep&layout=compact&card_width=360&hide_border=true&bg_color=15241A&title_color=E3A33B&text_color=E9D9B4" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com/?user=krishkumarwork3-beep&hide_border=true&background=181C20&ring=E3A33B&fire=C9553D&currStreak=E3A33B&sideNums=ECE4D2&sideLabels=A3A49C&currStreakNum=ECE4D2&currStreakLabel=3E8E84&dates=A3A49C&stroke=2E353B" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=krishkumarwork3-beep&hide_border=true&background=15241A&ring=E3A33B&fire=C8452E&currStreak=E3A33B&sideNums=E9D9B4&sideLabels=A9C49A&currStreakNum=E9D9B4&currStreakLabel=8FBF6A&dates=A9C49A&stroke=2E4A32" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=181C20&color=A3A49C&line=E3A33B&point=C9553D&area=true&area_color=E3A33B&title_color=ECE4D2" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph-2kyl.vercel.app/graph?username=krishkumarwork3-beep&hide_border=true&bg_color=15241A&color=A9C49A&line=E3A33B&point=C8452E&area=true&area_color=567D3E&title_color=E9D9B4" width="100%" alt="Contribution activity graph"/>
 
 <img src="assets/footer.svg" width="100%" alt="Complexity is the enemy of reliability. Build simple, robust, and scalable systems."/>
 
