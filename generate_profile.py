@@ -1015,6 +1015,7 @@ if __name__ == "__main__":
     save("h-stack.svg", header("02", "TECH STACK", "jutsu unlocked"))
     save("h-projects.svg", header("03", "PROJECTS", "village tour · missions"))
     save("h-why.svg", header("04", "WHY HIRE ME", "the tea-house board"))
+    save("h-stats.svg", header("05", "GITHUB STATS", "the mission board"))
     save("about.svg", about_scroll())
     save("stack.svg", stack_scene())
     save("stack-scroll.svg", jutsu_scroll())
